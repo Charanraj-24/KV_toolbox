@@ -1,0 +1,122 @@
+{
+  "n_examples": 8,
+  "config": {
+    "seed": 0,
+    "device": "cpu",
+    "verify_prefix_before_reuse": true,
+    "adapter": "linear",
+    "adapter_calibration_samples": 8,
+    "adapter_ridge_lambda": 0.01,
+    "adapter_calibration_fractions": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "degradation_check_tokens": 4,
+    "degradation_threshold": 0.35,
+    "max_new_tokens": {
+      "extract": 24,
+      "plan": 24,
+      "compute": 12
+    },
+    "do_sample": false,
+    "eval_subset_size": 8,
+    "disable_cache": false
+  },
+  "settings": {
+    "model_1->model_1->model_1": {
+      "step_assignment": [
+        "model_1",
+        "model_1",
+        "model_1"
+      ],
+      "n_examples": 8,
+      "accuracy": 0.0,
+      "avg_prefill_latency_s": 0.0062963999989733566,
+      "avg_decode_latency_s": 0.07077874999777123,
+      "avg_adapter_overhead_s": 0.0,
+      "total_latency_s": 1.84980359992187,
+      "cache_hit_rate": 0.5288948069241012,
+      "fallback_rate": 0.0,
+      "cross_model_adapter_fire_count": 0,
+      "no_cache_baseline": {
+        "avg_prefill_latency_s": 0.007032395832235731,
+        "avg_decode_latency_s": 0.07438343749951552,
+        "total_latency_s": 1.95397999996203,
+        "accuracy": 0.0
+      },
+      "speedup_vs_no_cache": 1.0563175463841459
+    },
+    "model_2->model_2->model_2": {
+      "step_assignment": [
+        "model_2",
+        "model_2",
+        "model_2"
+      ],
+      "n_examples": 8,
+      "accuracy": 0.0,
+      "avg_prefill_latency_s": 0.008033758333719257,
+      "avg_decode_latency_s": 0.09928290000304212,
+      "avg_adapter_overhead_s": 0.0,
+      "total_latency_s": 2.575599800082273,
+      "cache_hit_rate": 0.5891057934508817,
+      "fallback_rate": 0.0,
+      "cross_model_adapter_fire_count": 0,
+      "no_cache_baseline": {
+        "avg_prefill_latency_s": 0.008826595833549314,
+        "avg_decode_latency_s": 0.0954724791663466,
+        "total_latency_s": 2.503177799997502,
+        "accuracy": 0.0
+      },
+      "speedup_vs_no_cache": 0.9718815011235606
+    },
+    "model_3->model_3->model_3": {
+      "step_assignment": [
+        "model_3",
+        "model_3",
+        "model_3"
+      ],
+      "n_examples": 8,
+      "accuracy": 0.0,
+      "avg_prefill_latency_s": 0.004230016669074151,
+      "avg_decode_latency_s": 0.05143121666757603,
+      "avg_adapter_overhead_s": 0.0,
+      "total_latency_s": 1.3358696000796044,
+      "cache_hit_rate": 0.5204326923076923,
+      "fallback_rate": 0.0,
+      "cross_model_adapter_fire_count": 0,
+      "no_cache_baseline": {
+        "avg_prefill_latency_s": 0.005303754166864867,
+        "avg_decode_latency_s": 0.05806127916851741,
+        "total_latency_s": 1.5207608000491746,
+        "accuracy": 0.0
+      },
+      "speedup_vs_no_cache": 1.1384051257387342
+    },
+    "model_1->model_2->model_3": {
+      "step_assignment": [
+        "model_1",
+        "model_2",
+        "model_3"
+      ],
+      "n_examples": 8,
+      "accuracy": 0.0,
+      "avg_prefill_latency_s": 0.005917225000909336,
+      "avg_decode_latency_s": 0.07907236249896717,
+      "avg_adapter_overhead_s": 0.0008617541655742874,
+      "total_latency_s": 2.060432199970819,
+      "cache_hit_rate": 0.5491127218195451,
+      "fallback_rate": 0.0,
+      "cross_model_adapter_fire_count": 16,
+      "no_cache_baseline": {
+        "avg_prefill_latency_s": 0.0067804249999123085,
+        "avg_decode_latency_s": 0.07884460833277747,
+        "total_latency_s": 2.0550007999845548,
+        "accuracy": 0.0
+      },
+      "speedup_vs_no_cache": 0.9973639511232929
+    }
+  }
+}
